@@ -46,7 +46,7 @@
 - Pick individual effects to always show or always hide, so you can surface a couple of important passives without turning on every passive. These choices are per player, override the visibility settings, and are managed from the toggle at the top of the panel
 - Use `{{token.<path>}}` in an effect or item description to show a value from the token, such as `{{token.name}}`
 
-![Effects Panel](https://www.dfreds-modules.com/assets/images/effects-panel-6fb9a8eceda4102afdd74eccf1f887d3.png)
+![Effects Panel](https://raw.githubusercontent.com/DFreds/dfreds-module-docs/main/docs/free-modules/effects-panel/img/effects-panel.png)
 
 ## Getting Started
 
