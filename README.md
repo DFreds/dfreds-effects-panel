@@ -35,6 +35,15 @@
     <b>DFreds Effects Panel</b> is a FoundryVTT module that adds a panel of active effects for the selected token.
 </p>
 
+## Overview
+
+The Effects Panel shows the active effects on the selected token in the top-right
+corner of the canvas, so you can see and manage them without opening the
+character sheet. Click an effect to see its description, remaining duration, and
+expiration status, and click it again to close them. Only one effect is open at
+a time. Double-click an effect to open its configuration. Right-click it to
+enable, disable, or delete it, depending on your settings.
+
 ## Features
 
 - View all effects (active, disabled, and passive) on your selected token in a convenient panel
@@ -46,7 +55,7 @@
 - Pick individual effects to always show or always hide, so you can surface a couple of important passives without turning on every passive. These choices are per player, override the visibility settings, and are managed from the toggle at the top of the panel
 - Use `{{token.<path>}}` in an effect or item description to show a value from the token, such as `{{token.name}}`
 
-![Effects Panel](https://raw.githubusercontent.com/DFreds/dfreds-module-docs/main/docs/free-modules/effects-panel/img/effects-panel.png)
+![Selecting a token and clicking effects in the panel](https://raw.githubusercontent.com/DFreds/dfreds-module-docs/main/docs/free-modules/effects-panel/img/effects-panel.gif)
 
 ## Getting Started
 
