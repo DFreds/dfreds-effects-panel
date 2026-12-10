@@ -32,7 +32,7 @@
 </p>
 
 <p align="center">
-    <b>DFreds Effects Panel</b> is a FoundryVTT module that adds a panel of active effects for the selected token.
+    <b>DFreds Effects Panel</b> is a Foundry VTT module that adds a panel of active effects for the selected token.
 </p>
 
 ## Overview
@@ -46,13 +46,13 @@ enable, disable, or delete it, depending on your settings.
 
 ## Features
 
-- View all effects (active, disabled, and passive) on your selected token in a convenient panel
-- Click an effect to see its name, description, and remaining duration, and click again to dismiss it
-- Double-click any effect to quickly access its configuration
-- Customize right-click behavior to enable, disable, or delete effects with a single click
-- Configure visibility settings for different effect types and adjust panel behavior to match your preferences
-- Effects with Show Icon set to Always are shown in the panel even when passive effects are hidden
-- Pick individual effects to always show or always hide, so you can surface a couple of important passives without turning on every passive. These choices are per player, override the visibility settings, and are managed from the toggle at the top of the panel
+- View active, disabled, and passive effects for the selected token in a canvas panel
+- Click an effect to view its name, description, and remaining duration, and click again to close it
+- Double-click an effect to open its configuration
+- Customize right-click behavior to enable, disable, or delete effects
+- Configure visibility settings for each effect type and adjust icon size
+- Show effects with **Show Icon** set to **Always** even when passive effects are hidden
+- Pin individual effects to always show or always hide per player from the manage mode toggle, overriding category visibility settings
 - Use `{{token.<path>}}` in an effect or item description to show a value from the token, such as `{{token.name}}`
 
 ![Selecting a token and clicking effects in the panel](https://raw.githubusercontent.com/DFreds/dfreds-module-docs/main/docs/free-modules/effects-panel/img/effects-panel.gif)
