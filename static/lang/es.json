@@ -56,22 +56,6 @@
         "Passive": "Pasivo",
 
         "Unlimited": "Ilimitado",
-        "Expired": "Expirado",
-
-        "OneYear": "1 año",
-        "OneWeek": "1 semana",
-        "OneRound": "1 ronda",
-        "OneTurn": "1 turno",
-        "OneSecond": "1 segundo",
-
-        "ManyYears": "{years} años",
-        "ManyWeeks": "{weeks} semanas",
-        "ManyDays": "{days} días",
-        "ManyHours": "{hours} horas",
-        "ManyMinutes": "{minutes} minutos",
-        "ManyTurns": "{turns} turnos",
-        "ManyRounds": "{rounds} rondas",
-        "ManySeconds": "{seconds} segundos",
 
         "DeleteOrDisableEffect": "Eliminar o deshabilitar efecto",
         "DeleteOrDisableEffectContent": "¿Eliminar o deshabilitar {effect}?",

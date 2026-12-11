@@ -56,22 +56,6 @@
         "Passive": "Pasiv",
 
         "Unlimited": "Nelimitat",
-        "Expired": "Expirat",
-
-        "OneYear": "1 an",
-        "OneWeek": "1 săptămână",
-        "OneRound": "1 rundă",
-        "OneTurn": "1 tură",
-        "OneSecond": "1 secundă",
-
-        "ManyYears": "{years} ani",
-        "ManyWeeks": "{weeks} săptămâni",
-        "ManyDays": "{days} zile",
-        "ManyHours": "{hours} ore",
-        "ManyMinutes": "{minutes} minute",
-        "ManyRounds": "{rounds} runde",
-        "ManyTurns": "{turns} ture",
-        "ManySeconds": "{seconds} secunde",
 
         "DeleteOrDisableEffect": "Șterge sau Dezactivează Efectul",
         "DeleteOrDisableEffectContent": "Șterge sau Dezactivează {effect}?",

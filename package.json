@@ -1,7 +1,7 @@
 {
     "name": "dfreds-effects-panel",
     "version": "1.0.0",
-    "description": "A FoundryVTT module that adds a panel of active effects for the selected tokens.",
+    "description": "A Foundry VTT module that adds a panel of active effects for the selected token.",
     "private": true,
     "type": "module",
     "scripts": {
